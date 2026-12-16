@@ -1,0 +1,9 @@
+model.joblib
+metrics.json
+wandb/
+__pycache__/
+.pytest_cache/
+.venv/
+.ipynb_checkpoints/
+case.pdf
+dataset.zip
