@@ -17,7 +17,7 @@ TARGET = "Machine failure"
 
 # konfigurasi terbaik dari eksperimen W&B (rf-exp-3)
 N_ESTIMATORS = 50
-MAX_DEPTH = 10
+MAX_DEPTH = 2
 SEED = 42
 
 # nama kolom asli di CSV dan nama barunya

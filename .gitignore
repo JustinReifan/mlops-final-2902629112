@@ -7,3 +7,5 @@ __pycache__/
 .ipynb_checkpoints/
 case.pdf
 dataset.zip
+.config
+sample_data
